@@ -1,9 +1,15 @@
+html{ box-sizing: border-box;}
+*, *:before, *:after {
+	box-sizing: inherit;
+}
+
 body {
 	background: #fefefe;
 }
 
 h1 {
 	color: darkgreen;
+	padding: 50px;
 }
 
 
@@ -33,6 +39,7 @@ section a {
 
 .my-article {
 	color: hotpink;
+	padding: 16px;
 }
 
 .praca_domowa {
@@ -57,3 +64,13 @@ section a {
 .about {
 	color: #26d907;
 }
+ section{
+	padding: 16px;
+ }
+ footer {
+	padding: 16px;
+ }
+
+ header{
+	padding: 16px;
+ }
