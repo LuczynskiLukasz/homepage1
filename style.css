@@ -29,9 +29,6 @@ h2 {
 
 
 
-a {
-	color: #fb18e8;
-}
 
 section a {
 	color: orange;
@@ -72,5 +69,24 @@ section a {
  }
 
  header{
+	
+ }
+ .navigation {
+	background: blue;
 	padding: 16px;
+	
+ }
+ .navigation__link {
+	color: white;
+ }
+ .section{ 
+	background: #e1c7c7;
+	margin-bottom: 16px;
+ }
+ .section__header{
+	color: #0f6168;
+ }
+ .section__header--special{
+	color: tomato;
+	margin-left: 64px;
  }
