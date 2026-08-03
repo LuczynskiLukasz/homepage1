@@ -5,6 +5,7 @@ html{ box-sizing: border-box;}
 
 body {
 	background: #fefefe;
+	font-family:Arial, Helvetica, sans-serif;
 }
 
 h1 {
@@ -31,7 +32,11 @@ h2 {
 #Jest_git {
 	background: rgb(86, 243, 86);
 }
-
+.page-header__heading {
+	font-size: 32;
+	font-weight: 700;
+	letter-spacing: -0,2px;
+}
 
 .position{
 	position: sticky;
@@ -80,6 +85,9 @@ section a {
  section{
 	padding: 16px;
  }
+.section p {
+	line-height: 1,5;
+}
  
  .footer{
 	padding: 16px;
@@ -123,4 +131,8 @@ padding: 16px;
  .section__image {
 	max-width:100%;
 	display: block;
+ }
+ .specjal{
+	color: hotpink;
+	font-weight: 700;
  }
