@@ -6,6 +6,32 @@ html{ box-sizing: border-box;}
 body {
 	background: #fefefe;
 	font-family:Arial, Helvetica, sans-serif;
+	background-image: url('/wtf.jpg');
+	background-position: center center;
+	background-repeat: repeat-x;
+	background-attachment: fixed;
+
+}
+.main{
+	
+}
+
+.flex {
+	border: 2px solid blue;
+	display: flex;
+	flex-flow: column;
+row-gap: 2rem;
+	
+	
+}
+.flex_item {
+	background: grey;
+	color: white;
+	border: 1px solid orange ;
+	border-radius: 1rem;
+	padding: 1rem;
+	
+	height: 50px;
 }
 
 h1 {
@@ -48,10 +74,16 @@ section a {
 }
 
 .my-article {
-	color: hotpink;
+	color: rgb(1, 39, 14);
 	padding: 16px;
 }
+.my-article__list{
+	list-style-type: circle;
+}
 
+ol{
+	list-style: disc;
+}
 .praca_domowa {
 	color: #fb18e8;
 	background: black;
@@ -112,10 +144,13 @@ border-radius: 8px;
  .navigation {
 	background: blue;
 padding: 16px;
-	
+	display: flex;
+	justify-content: center;
+	gap: 24px;
  }
  .navigation__link {
 	color: white;
+	
  }
  .section{ 
 	background: #e1c7c7;
@@ -135,4 +170,13 @@ padding: 16px;
  .specjal{
 	color: hotpink;
 	font-weight: 700;
+ }
+
+ table{
+	width: 100%;
+	text-align: left;
+ }
+
+ table caption{
+	margin-bottom: 2rem;
  }

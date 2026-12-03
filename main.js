@@ -14,3 +14,14 @@ header.style.color='red'
 
 const contentJs = document.querySelector('.my-article__content--js');
 contentJs.innerHTML= 'Jestem zadowoly z mojej strony 😊'
+
+const deathStar = {
+    diameter: 12000,
+    fire: ( target) => {console.log (`${target} destroyed`)},
+    isOperating: true,
+    levels: 357,
+    name: 'Death Star',
+    population: 10000,
+}
+console.log (deathStar.name)
+deathStar.fire('alderaan')
