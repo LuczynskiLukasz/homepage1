@@ -25,3 +25,17 @@ const deathStar = {
 }
 console.log (deathStar.name)
 deathStar.fire('alderaan')
+
+const button = document.querySelector('.page-header__button--js')
+console.log(button)
+const clickFunction = (e) => {
+    const header = document.querySelector('.specjal')
+    header.innerHTML = 'klik, klik';
+}
+button.addEventListener('click', clickFunction)
+
+button.classList.add('testowa')
+
+
+console.log(button.classList)
+

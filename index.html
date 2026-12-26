@@ -10,6 +10,15 @@
 </head>
 
 <body>
+
+<div class="grid">
+	<div class="grid_item">1</div>
+	<div class="grid_item">2</div>
+	<div class="grid_item">3</div>
+	<div class="grid_item">4</div>
+	<div class="grid_item">5</div>
+</div>
+
 	<div class ="flex">
 		<div class="flex_item">1</div>
 		<div class="flex_item">2</div>
@@ -18,16 +27,141 @@
 		<div class="flex_item">5</div>
 	</div>
 	<header class="position">
-		<nav class="navigation">
+		<button class=" hamburger hamburger--js" aria-label="MENU">🍔</button>
+		<nav class="navigation navigation--js">
 			<a class="navigation__link" href="index.html">Strona główna.</a>
 			<a class="navigation__link" href="nauka-html.html"> Nauka html.</a>
 			<a class="navigation__link" href="testowy1.html"> Zdjęcie 1</a>
 			<a class="navigation__link" href="testowy2.html">Zdjęcie 2</a>
 		</nav>
+
+		
 	</header>
+
+
 	<main>
+
+<header class="page-header" id="top">
+			<h1 class="page-header__heading page-header__heading--js">
+			
+		</header>
+		<section class="form">
+			<form action="https://forms.cotenfrontend.pl">
+				<p>
+<label for="firstName">Imię</label>
+				<input placeholder="imię"   id="firstName" value="Łukasz"  type="text" name="firstName"/>	
+				</p>
+				<p><label for="lastName">Nazwisko</label>
+				<input placeholder="nazwisko"  id="lastName"  type="text" name="lastName" required/>	
+				</p>
+
+<p>
+<label for="secret">Tajne hasło</label>
+				<input placeholder="secret"   id="secret"   type="password" name="secret"/>	
+				</p>
+
+<p>
+<label for="plik">Załącz plik</label>
+				<input placeholder="Załącz plik"   id="plik"   type="file" name="załącz plik"/>	
+				</p>
+
+				<p>
+					<fieldset>
+						<legend>
+							Dane adresowe:
+						</legend>
+
+<p><label for="Ulica">Ulica</label>
+				<input placeholder="ulica"  id="ulica"  type="text" name="ulica"/>	
+<p>
+<label for="Miasto">Miasto</label>
+				<input placeholder="Wpisz Miasto"   id="Miasto"  type="text" name="Miasto"/>	
+				</p>
+
+				<p>
+<label for="Kod pocztowy">Kod pocztowy</label>
+				<input placeholder="Kod pocztowy"   id="Kod pocztowy"   type="text" name="Kod pocztowy"/>	
+				</p>
+
+<p>
+<label for="phone">Numer telefonu</label>
+				<input placeholder="Numer telefonu"   id="phone"   type="tel" name="Numer telefonu"/>	
+				</p>
+
+					</fieldset>
+				</p>
+<p>
+<label for="size">wybierz rozmiar</label>
+				<select id="size" name="size">
+					<option value="s">S</option>
+					<option value="m">M</option>
+					<option value="l">L</option>
+					<option value="xl">XL</option>
+					<option value="xxl">XXL</option>
+				</select>	
+				</p>
+
+				<p>
+<label for="age">Twój wiek</label>
+				<input placeholder="Wiek"   id="age"   type="number" name="age"/>	
+				</p>
+
+				<p>
+<label for="e-mail">e-mail</label>
+				<input placeholder="e-mail"   id="e-mail"   type="e-mail" name="e-mail"/>	
+				</p>
+
+				<p>
+<label for="favNumber">Ulubiona liczba</label>
+				<input    id="favNumber"   type="range" name="favNumber" min="0"  max="100"   />	
+				</p>
+
+<p>
+<label for="comment">Komentarz</label>
+<textarea id="comment" name="comment"></textarea>
+				
+				</p>
+				<p>
+
+<input type="submit" value="Wyślij"/>
+				
+				</p>
+
+<p>
+	<fieldset>
+						<legend>
+						Ulubione lody:
+						</legend>
+	<label>
+		<input name="icecream" type="radio" value="chocolate" /> Czekoladowy
+	</label><br/>
+	<label><input name="icecream" type="radio" value="vanilla" /> Waniliowy</label><br/>
+	<label><input name="icecream" type="radio" value="strawberry" /> Truskawkowy</label><br/>
+	<label><input name="icecream" type="radio" value="karmel" /> Karmelowy</label>
+	</fieldset></p>
+
+
+<p>
+	<fieldset>
+						<legend>
+						Ulubione filmy:
+						</legend>
+	<label>
+		<input name="Band" type="checkbox" value="matrix" /> matrix
+	</label>
+	<label><input name="band" type="checkbox" value="Terminator" /> Terminator</label>
+	<label><input name="band" type="checkbox" value="Szybcy i wściekli" /> Szybcy i wściekli</label>
+	<label><input name="band" type="checkbox" value="John Vick" /> John Vick</label>
+	</fieldset></p>
+
+
+
+			</form>
+		</section>
+
 		<header class="page-header" id="top">
 			<h1 class="page-header__heading page-header__heading--js">
+				<button class="page-header__button page-header__button--js">Zmień tekst nagłówka</button>
 				<span class="specjal"> Łukasz Łuczyński </span> - strona internetowa
 			</h1>
 		</header>
@@ -177,7 +311,8 @@
 		</p>
 	</footer>
 
-	<script defer src="main.js">
+	<script defer src="main.js"></script>
+		<script defer src="hamburger.js">
 	</script>
 </body>
 

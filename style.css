@@ -12,9 +12,7 @@ body {
 	background-attachment: fixed;
 
 }
-.main{
-	
-}
+
 
 .flex {
 	border: 2px solid blue;
@@ -44,6 +42,15 @@ h2 {
 	color: #1460AA;
 }
 
+
+
+header{
+	min-height: 50px;
+	background: blue;
+	display: flex;
+	justify-content: flex-end;
+	width: 100%;
+}
 .paragraf{
 	color: white;
 	background: black;
@@ -59,15 +66,15 @@ h2 {
 	background: rgb(86, 243, 86);
 }
 .page-header__heading {
+	
 	font-size: 32;
 	font-weight: 700;
 	letter-spacing: -0,2px;
 }
 
-.position{
-	position: sticky;
-	top: 0;
-}
+
+
+
 
 section a {
 	color: red;
@@ -103,7 +110,7 @@ ol{
 	color: #1460AA;
  }
  main{
-	max-width: 768px;
+	max-width: 100%;
 	margin: 0 auto;
  }
 
@@ -141,16 +148,59 @@ border-radius: 8px;
 
 }
  
- .navigation {
+.grid{
+	display: grid;
+	grid-template-columns: 1fr 1fr 2fr;
+	grid-template-rows: 200px 200px 200px;
+	column-gap: 20px;
+}
+.grid_item{
+	backround: grey;
+	color: #26d907;
+	border: 1px solid #fb18e8;
+	border-radius: 1rem;
+	padding: 1rem;
+	flex: 0 1 50px;
+}
+
+.hamburger {
+	padding: 5px;
 	background: blue;
+	border: 0;
+	font-size: 2rem;
+}
+ .navigation {
+	background: green;
 padding: 16px;
-	display: flex;
+display: none;
+flex-direction: column;
+	
 	justify-content: center;
+	align-items: center;
 	gap: 24px;
+	position: absolute;
+	top: 50px;
+	width: 100%;	
  }
+ 
+
+.navigation--open {
+		display: flex;
+	}
+
  .navigation__link {
 	color: white;
 	
+ }
+.position{
+	position: sticky;
+	top: 0;
+}
+ .page-header__button{
+	background: yellow;
+	border: 0;
+	border-radius: 20px;
+	display: inline-block;
  }
  .section{ 
 	background: #e1c7c7;
@@ -158,19 +208,26 @@ padding: 16px;
  }
  .section__header{
 	color: #0f6168;
+	font-size: 20px;
  }
  .section__header--special{
 	color: tomato;
-	margin-left: 20px;
+	margin-left: 16;
  }
  .section__image {
 	max-width:100%;
 	display: block;
  }
  .specjal{
+	font-size: 20px;
 	color: hotpink;
 	font-weight: 700;
  }
+
+textarea{
+	width: 100%;
+	min-height: 20rem;
+}
 
  table{
 	width: 100%;
@@ -180,3 +237,56 @@ padding: 16px;
  table caption{
 	margin-bottom: 2rem;
  }
+.article-grid {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 12px;
+}
+
+ @media screen and (min-width: 768px) and (max-width: 1024px) {
+	body{
+		background: black;
+
+	}
+	
+	.article-grid {
+		grid-template-columns: 1fr 1fr 1fr;}
+.specjal{
+	font-size: 60px;
+color: red;}
+
+.hamburger {
+	background: green;
+	border: 0;
+
+}
+
+.navigation {
+	background: blue;
+padding: 16px;
+
+
+	display: flex;
+
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	gap: 24px;
+	position: static;
+	width: 100%;
+	
+ }
+ .navigation__link {
+	color: pink;
+	
+ }
+
+ }
+ @media screen and (min-width: 1280px) {
+	.specjal{
+	font-size: 60px;
+color: green;}
+	.article-grid {
+		grid-template-columns: 1fr 1fr 1fr;}
+ 
+}
