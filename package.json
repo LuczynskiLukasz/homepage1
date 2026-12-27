@@ -1,0 +1,23 @@
+{
+  "name": "homepage1",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/LuczynskiLukasz/homepage1#readme",
+  "bugs": {
+    "url": "https://github.com/LuczynskiLukasz/homepage1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LuczynskiLukasz/homepage1.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "normalize.css": "^8.0.1"
+  }
+}
